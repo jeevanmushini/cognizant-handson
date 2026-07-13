@@ -1,0 +1,37 @@
+.box {
+  width: 300px;
+  display: inline-block;
+  margin: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  vertical-align: top;
+}
+
+.box dt {
+  font-weight: 500;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+.box dd {
+  margin-left: 0;
+  margin-bottom: 10px;
+  color: #f8fafc;
+  font-size: 0.9rem;
+}
+
+.ongoingHeader {
+  color: #10b981;
+}
+
+.completedHeader {
+  color: #06b6d4;
+}
