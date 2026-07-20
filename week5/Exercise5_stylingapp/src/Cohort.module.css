@@ -1,0 +1,68 @@
+.dashboard {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.title {
+  color: #333;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cohortList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cohortCard {
+  background: white;
+  border-left: 5px solid #0056b3;
+  padding: 15px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.completedCard {
+  border-left-color: #28a745;
+}
+
+.cohortHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cohortName {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.badgeActive {
+  background-color: #e7f1ff;
+  color: #0056b3;
+}
+
+.badgeCompleted {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.details {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+}
